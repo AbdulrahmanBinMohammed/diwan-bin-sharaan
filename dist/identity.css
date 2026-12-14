@@ -150,3 +150,10 @@ header .brand small{font-size:13px;line-height:1.7}
  .poem-card .card-foot{font-size:12px}
  .verse-actions button{color:var(--muted)}
 }
+
+/* Download the approved edition without displacing the browse action. */
+.hero-actions{display:flex;justify-content:center;align-items:stretch;flex-wrap:wrap;gap:10px;margin-inline:auto}
+.hero-copy .hero-actions .primary{justify-content:center;gap:10px;white-space:nowrap}
+.hero-copy .hero-actions .download-diwan{color:#183535;background:#fbefda;border:1px solid #8a6a3a}
+.hero-copy .hero-actions .download-diwan:hover,.hero-copy .hero-actions .download-diwan:focus-visible{background:#ead9ba}
+
